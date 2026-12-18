@@ -6,7 +6,9 @@ A collection of plugins for [Vencord](https://vencord.dev/), installed together 
 
 ## Plugins
 
+- **CallBuddies:** counts how long you have been in calls with each person. Right-click someone to see **In calls together**, or open the plugin's settings for your top 25. It counts while Discord is open on this PC, starting from when you install it; time while your PC sleeps is not counted.
 - **FriendCalls:** right-click a friend and choose **Join Their Call** to go straight to the voice channel they are in, or **Notify When They Join a Call** to get an alert. You only see calls in channels you have access to, and alerts stay quiet while you are on Do Not Disturb. **Join Sound** sets an MP3 for that friend, which plays when they join a call or enter yours. In your call it replaces Discord's own join sound. Each friend's sound has its own volume slider in the same menu. Sounds stop after 10 seconds.
+- **GameTime:** counts how long you play each game that Discord detects (the ones it shows as "Playing"). Open the plugin's settings for your top 25. Game launchers like Steam are not counted, and it only counts while Discord is open.
 - **StickerBox:** a button next to the chat bar that holds your own pictures and GIFs. Click one to send it as a normal image, without Nitro. Add pictures from your PC, or right-click one in a chat and choose **Save to Sticker Box**. They are stored on your PC, up to 10 MB each.
 
 Each plugin can be turned off on its own in Vencord's plugin settings.
