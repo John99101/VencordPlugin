@@ -2,7 +2,7 @@
 
 > Vibe-coded with AI assistance. Use at your own risk. Review the source code before running the installer or using the plugins.
 
-A collection of plugins for [Vencord](https://vencord.dev/), installed together with one BAT file.
+A collection of plugins for [Vencord](https://vencord.dev/), installed together with one BAT file: join and follow your friends' calls, see who you spend the most call time with, track your play time, and send your own stickers without Nitro.
 
 ## Plugins
 
@@ -12,6 +12,10 @@ A collection of plugins for [Vencord](https://vencord.dev/), installed together 
 - **StickerBox:** a button next to the chat bar that holds your own pictures and GIFs. Click one to send it as a normal image, without Nitro. Add pictures from your PC, or right-click one in a chat and choose **Save to Sticker Box**. They are stored on your PC, up to 10 MB each.
 
 Each plugin can be turned off on its own in Vencord's plugin settings.
+
+## Your data
+
+Everything the plugins save (call times, play times, join sounds, stickers) stays inside Discord on your PC. Nothing is uploaded, and it is not shared between PCs. Turning a plugin off keeps its data; turning it back on continues where it left off.
 
 ## Install on Windows
 
