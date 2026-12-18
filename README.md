@@ -15,7 +15,7 @@ Each plugin can be turned off on its own in Vencord's plugin settings.
 
 ## Your data
 
-Everything the plugins save (call times, play times, join sounds, stickers) stays inside Discord on your PC. Nothing is uploaded, and it is not shared between PCs. Turning a plugin off keeps its data; turning it back on continues where it left off.
+Everything the plugins save (call times, play times, join sounds, stickers) stays inside Discord on your PC. Nothing is uploaded except a sticker you choose to send, and it is not shared between PCs. Turning a plugin off keeps its data; turning it back on continues where it left off.
 
 ## Install on Windows
 
